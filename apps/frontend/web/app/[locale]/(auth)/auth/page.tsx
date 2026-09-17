@@ -19,7 +19,6 @@ export default function AuthPage() {
     useState<ProfessionalStatus>('none');
   const [email, setEmail] = useState('');
   
-  // Estados para o KYC do Profissional
   const [biFile, setBiFile] = useState<File | null>(null);
   const [faceScan, setFaceScan] = useState<boolean>(false);
   const [cvFile, setCvFile] = useState<File | null>(null);

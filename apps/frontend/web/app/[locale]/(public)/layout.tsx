@@ -1,4 +1,5 @@
 import Footer from "@/components/layout/Footer";
+import Headers from "@/components/layout/header";
 
 export default function PublicLayout({
   children,
@@ -7,6 +8,7 @@ export default function PublicLayout({
 }>) {
   return (
     <>
+      <Headers/>
       {children}
       <Footer />
     </>
